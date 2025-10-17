@@ -1,0 +1,51 @@
+# Pipeline runtime files
+pipeline.log
+pipeline.pid
+*.pid
+*.log
+
+# Generated sites and specs
+sites/
+site-specs/
+runs/
+pending-approvals/
+approved/
+rejected/
+completed-approvals/
+
+# Sensitive data
+config.json
+state.json
+deployments.json
+*.secret
+*.key
+.env
+.env.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*~
+
+# Node modules (if any)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Test files
+test-results/
+playwright-report/
+screenshots/
+
+# Keep example configs
+!config.example.json
+!state.example.json

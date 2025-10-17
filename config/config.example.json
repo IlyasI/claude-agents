@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "interval": 1800,
+  "description": "Run pipeline every 30 minutes (1800 seconds)",
+  "generationMode": "creative",
+  "generationModes": ["creative", "template", "themed"],
+  "qualityGates": {
+    "minTestPassRate": 90,
+    "requireAccessibility": true,
+    "requireResponsive": true
+  },
+  "deployment": {
+    "autoDeploy": true,
+    "requireApproval": true,
+    "environment": "production"
+  },
+  "limits": {
+    "maxConcurrentRuns": 1,
+    "maxDailyDeployments": 20,
+    "maxRetries": 3
+  },
+  "notifications": {
+    "onSuccess": false,
+    "onFailure": true,
+    "onQuotaWarning": true
+  },
+  "cleanup": {
+    "keepSuccessfulRuns": 10,
+    "keepFailedRuns": 50,
+    "autoCleanupAfterDays": 7
+  }
+}
