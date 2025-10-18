@@ -74,14 +74,20 @@ A comprehensive multi-agent system for autonomous website generation, testing, s
     - Screenshot capture
     - Visual catalogs
 
+12. **iOS Dusen Builder** (`/ios-dusen-builder`)
+    - Rapid iOS app development
+    - Dusen Dusen design system for iOS
+    - Linux testing with Swift packages
+    - TestFlight & App Store deployment
+
 ### Core System Agents
 
-12. **Master Coordinator** (`/master`)
+13. **Master Coordinator** (`/master`)
     - Orchestrates all agents
     - Task delegation
     - Progress tracking
 
-13. **Agent Writer** (`/agent-writer`)
+14. **Agent Writer** (`/agent-writer`)
     - Creates new agents
     - Agent design patterns
 
@@ -223,6 +229,7 @@ claude-agents-repo/
 │   ├── code-reviewer.md
 │   ├── deployment-agent.md
 │   ├── dusen-design.md
+│   ├── ios-dusen-builder.md
 │   ├── master.md
 │   ├── pipeline-orchestrator.md
 │   ├── playwright-master.md
@@ -244,6 +251,7 @@ claude-agents-repo/
 │   ├── AGENT_IMPROVEMENTS_GUIDE.md
 │   ├── APPROVAL_SYSTEM_GUIDE.md
 │   ├── AUTONOMOUS_PIPELINE_GUIDE.md
+│   ├── ios-linux-testing-setup.md
 │   ├── PIPELINE_QUICK_START.md
 │   ├── QUICK_REFERENCE.md
 │   └── USAGE_EXAMPLES.md
@@ -324,6 +332,7 @@ tail -f ~/.claude/coordination/pipeline/pipeline.log
 - **Full Guide**: `docs/AUTONOMOUS_PIPELINE_GUIDE.md`
 - **Approval System**: `docs/APPROVAL_SYSTEM_GUIDE.md`
 - **Security**: Agent definition in `agents/security-reviewer.md`
+- **iOS Development on Linux**: `docs/ios-linux-testing-setup.md`
 - **Usage Examples**: `docs/USAGE_EXAMPLES.md`
 - **Agent Improvements**: `docs/AGENT_IMPROVEMENTS_GUIDE.md`
 
